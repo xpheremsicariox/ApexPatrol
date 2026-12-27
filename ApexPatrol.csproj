@@ -18,19 +18,10 @@
     <PackageReference Include="RAGENativeUI" Version="1.9.3" PrivateAssets="all" ExcludeAssets="runtime" />
     <!-- Lets net48 build on machines without the Windows targeting pack. -->
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
-    <Reference Include="LSPD First Response">
-      <HintPath>$(Gta5Dir)\Plugins\LSPD First Response.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="ApexCommon"><HintPath>$(Gta5Dir)\ApexCommon.dll</HintPath><Private>false</Private></Reference>
+    <ProjectReference Include="references\LspdfrReference\LspdfrReference.csproj" PrivateAssets="all" Private="false" />
+    <Reference Include="ApexCommon"><HintPath>libs\ApexCommon.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
   </ItemGroup>
-  <Target Name="CheckLspdfrReference" BeforeTargets="CoreCompile">
-    <Error Condition="'$(Gta5Dir)' == ''"
-           Text="GTA5_DIR is not set. Point it at your GTA V folder so the build can reference Plugins\LSPD First Response.dll from your own LSPDFR install. Nothing is downloaded into or committed to this repo." />
-    <Error Condition="'$(Gta5Dir)' != '' and !Exists('$(Gta5Dir)\Plugins\LSPD First Response.dll')"
-           Text="LSPD First Response.dll not found under $(Gta5Dir)\Plugins. Check GTA5_DIR points at the GTA V folder with LSPDFR installed." />
-  </Target>
 </Project>
