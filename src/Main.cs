@@ -51,7 +51,7 @@ namespace ApexPatrol
                 if (!CommonServices.VerifyRequiredApi())
                 {
                     var commonFileVer = System.Diagnostics.FileVersionInfo.GetVersionInfo(typeof(DependencyChecker).Assembly.Location).FileVersion;
-                Game.LogTrivial($"[ApexPatrol] ApexCommon 1.6.0+ required (detected FileVersion={commonFileVer ?? \"unknown\"}).");
+                Game.LogTrivial("[ApexPatrol] ApexCommon 1.6.0+ required (detected FileVersion=" + (commonFileVer ?? "unknown") + ").");
                     return;
                 }
                 PatrolSettings settings = PatrolSettings.Load();
