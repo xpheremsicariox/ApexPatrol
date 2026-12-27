@@ -1,7 +1,6 @@
 [CmdletBinding()]
 param(
     [string]$Gta5Dir = $env:GTA5_DIR,
-    [string]$LspdfrPath = $env:LspdfrPath,
     [string]$CommonPath = $env:CommonPath
 )
 
@@ -19,9 +18,6 @@ try {
     if (-not (Get-Command dotnet -ErrorAction SilentlyContinue)) {
         throw 'Install the .NET SDK and the .NET Framework 4.8 Developer Pack on Windows.'
     }
-    if ([string]::IsNullOrWhiteSpace($LspdfrPath) -and $Gta5Dir) {
-        $LspdfrPath = Join-Path $Gta5Dir 'Plugins\LSPD First Response.dll'
-    }
     if ([string]::IsNullOrWhiteSpace($CommonPath)) {
         $localCommon = Join-Path $root 'libs\ApexCommon.dll'
         if (Test-Path -LiteralPath $localCommon) { $CommonPath = $localCommon }
@@ -38,7 +34,6 @@ try {
         Write-Host "$name file version: $([Diagnostics.FileVersionInfo]::GetVersionInfo($full).FileVersion)"
         return $full
     }
-    $LspdfrPath = Resolve-Reference $LspdfrPath 'LSPD First Response'
     $CommonPath = Resolve-Reference $CommonPath 'ApexCommon'
     $commonVersionText = [Diagnostics.FileVersionInfo]::GetVersionInfo($CommonPath).FileVersion
     $commonVersion = $null
@@ -59,7 +54,7 @@ try {
         }
     }
 
-    & dotnet build ApexPatrol.csproj -c Release --no-incremental "-p:LspdfrPath=$LspdfrPath" "-p:CommonPath=$CommonPath"
+    & dotnet build ApexPatrol.csproj -c Release --no-incremental
     if ($LASTEXITCODE -ne 0) { throw "Compilation failed (exit $LASTEXITCODE). No ZIP generated." }
 
     $dll = Join-Path $root 'bin\Release\net48\ApexPatrol.dll'
