@@ -3,6 +3,8 @@
     <TargetFramework>net48</TargetFramework>
     <PlatformTarget>x64</PlatformTarget>
     <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DefaultItemExcludes>$(DefaultItemExcludes);references\**\*.cs;package\**\*.cs</DefaultItemExcludes>
     <AssemblyName>ApexPatrol</AssemblyName>
     <RootNamespace>ApexPatrol</RootNamespace>
     <!-- Point GTA5_DIR at your GTA V folder, e.g. set GTA5_DIR=C:\Games\GTAV
