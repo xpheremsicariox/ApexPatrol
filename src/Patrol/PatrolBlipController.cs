@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Drawing;
 using Rage;
+using Rage.Native;
 
 namespace ApexPatrol.Patrol
 {
@@ -52,7 +53,7 @@ namespace ApexPatrol.Patrol
                     try
                     {
                         if (pair.Value != null && pair.Value.Exists())
-                            pair.Value.Delete();
+                            NativeFunction.Natives.REMOVE_BLIP(pair.Value);
                     }
                     catch
                     {
@@ -73,7 +74,7 @@ namespace ApexPatrol.Patrol
                 try
                 {
                     if (pair.Value != null && pair.Value.Exists())
-                        pair.Value.Delete();
+                        NativeFunction.Natives.REMOVE_BLIP(pair.Value);
                 }
                 catch
                 {
