@@ -8,31 +8,10 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download reference DLLs from private release
-        shell: pwsh
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh release download reference-dlls --repo xpheremsicariox/ApexPatrol --pattern "*.dll" --dir ci-gta/Plugins
-          if ($LASTEXITCODE -ne 0) { throw 'Reference DLL download failed.' }
-          $downloaded = 'ci-gta/Plugins/LSPD.First.Response.dll'
-          $reference = 'ci-gta/Plugins/LSPD First Response.dll'
-          if (Test-Path -LiteralPath $downloaded) {
-            Move-Item -LiteralPath $downloaded -Destination $reference -Force
-          }
-          if (!(Test-Path -LiteralPath $reference)) { throw 'Missing LSPD First Response.dll reference.' }
-          if ([Reflection.AssemblyName]::GetAssemblyName((Resolve-Path $reference).Path).Name -ne 'LSPD First Response') {
-            throw 'Invalid LSPDFR reference assembly.'
-          }
-          if (!(Test-Path -LiteralPath 'libs/ApexCommon.dll')) { throw 'Missing ApexCommon build reference.' }
-          Copy-Item -LiteralPath 'libs/ApexCommon.dll' -Destination 'ci-gta/ApexCommon.dll' -Force
-          "LspdfrPath=$((Resolve-Path $reference).Path)" >> $env:GITHUB_ENV
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 8.0.x
       - name: Build ApexPatrol (Release)
-        env:
-          GTA5_DIR: ${{ github.workspace }}/ci-gta
         run: dotnet build ApexPatrol.csproj -c Release
       - name: Upload ApexPatrol.dll
         uses: actions/upload-artifact@v4
@@ -42,14 +21,12 @@ jobs:
           if-no-files-found: error
       - name: Compile and verify tester ZIP
         shell: pwsh
-        env:
-          GTA5_DIR: ${{ github.workspace }}/ci-gta
         run: ./scripts/Build-Package.ps1
       - name: Upload tester ZIP
         uses: actions/upload-artifact@v4
         with:
-          name: ApexPatrol-0.1.0-apexcommon-1.6.1
+          name: ApexPatrol-0.1.0-dev
           path: |
-            ApexPatrol-0.1.0-apexcommon-1.6.1.zip
-            ApexPatrol-0.1.0-apexcommon-1.6.1.zip.sha256
+            ApexPatrol-0.1.0-dev.zip
+            ApexPatrol-0.1.0-dev.zip.sha256
           if-no-files-found: error
