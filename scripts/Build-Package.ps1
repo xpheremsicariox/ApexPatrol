@@ -44,7 +44,7 @@ try {
         'Config/ApexPatrol.ini',
         'Config/Peds/Civilian.json', 'Config/Peds/Police.json',
         'Config/Vehicles/Civilian.json', 'Config/Vehicles/Police.json',
-        'Config/Vehicles/Plates.json', 'INSTALLME.md'
+        'Config/Vehicles/Plates.json', 'INSTALLME.md', 'assets/MenuBanner.png', 'LICENSE'
     )
     foreach ($file in $requiredConfig) {
         if (-not (Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing package input: $file" }
@@ -74,7 +74,10 @@ try {
     foreach ($file in ($requiredConfig | Where-Object { $_ -like 'Config/*.json' })) {
         Copy-Item -LiteralPath $file -Destination (Join-Path $config $file.Substring(7))
     }
+    New-Item -ItemType Directory -Force -Path (Join-Path $config 'Assets') | Out-Null
+    Copy-Item -LiteralPath 'assets/MenuBanner.png' -Destination (Join-Path $config 'Assets')
     Copy-Item -LiteralPath 'INSTALLME.md' -Destination $stage
+    Copy-Item -LiteralPath 'LICENSE' -Destination $stage
 
     $binaries = @(Get-ChildItem -LiteralPath $stage -Recurse -File | Where-Object { $_.Extension -in '.dll','.asi','.exe' })
     if ($binaries.Count -ne 1 -or $binaries[0].Name -ne 'ApexPatrol.dll') {
@@ -86,7 +89,7 @@ try {
     try {
         $entries = @($archive.Entries | ForEach-Object { $_.FullName.Replace('\','/') })
         $prefix = 'Grand Theft Auto V/Plugins/LSPDFR/'
-        $expected = @('INSTALLME.md', ($prefix + 'ApexPatrol.dll'))
+        $expected = @('INSTALLME.md', 'LICENSE', ($prefix + 'ApexPatrol.dll'), ($prefix + 'ApexPatrol/Assets/MenuBanner.png'))
         $expected += @($requiredConfig | Where-Object { $_ -like 'Config/*' } |
             ForEach-Object { $prefix + 'ApexPatrol/' + $_.Substring(7) })
         foreach ($entry in $expected) {
