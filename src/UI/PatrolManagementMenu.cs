@@ -1,5 +1,7 @@
 using System;
 using System.Diagnostics;
+using System.Drawing;
+using System.IO;
 using System.Threading;
 using ApexCommon;
 using ApexPatrol.Configuration;
@@ -32,6 +34,10 @@ namespace ApexPatrol.UI
         private UIMenu menu;
         private UIMenuItem status, activity, unitLimit;
         private bool armed, closed;
+        private const string BannerPath = "Plugins/LSPDFR/ApexPatrol/Assets/MenuBanner.png";
+        private static Rage.Texture banner;
+        private static bool bannerAttempted;
+        private bool renderSubscribed;
         private long nextStatus;
 
         internal PatrolManagementMenu(PatrolSettings options, OwnedEntityRegistry registry,
@@ -48,6 +54,7 @@ namespace ApexPatrol.UI
             pool = new MenuPool();
             menu = new UIMenu("ApexPatrol", "PATROL MANAGEMENT");
             pool.Add(menu);
+            ApplyBanner();
             status = new UIMenuItem("Current patrol status", "Live district, unit, event and entity counts.");
             menu.AddItem(status);
             sceneStatus = new UIMenuItem("Active incident / Next scene", "Select to cycle nearby incidents.");
@@ -196,10 +203,39 @@ namespace ApexPatrol.UI
             finally { Close(); }
         }
 
+        private void ApplyBanner()
+        {
+            if (!bannerAttempted)
+            {
+                bannerAttempted = true;
+                try
+                {
+                    string path = Path.GetFullPath(BannerPath);
+                    if (File.Exists(path)) banner = Game.CreateTextureFromFile(path);
+                    else Game.LogTrivial("[ApexPatrol] Menu banner missing; using red fallback.");
+                }
+                catch (Exception ex) { Game.LogTrivial("[ApexPatrol] Menu banner unavailable: " + ex.Message); }
+            }
+            if (banner != null)
+            {
+                menu.SetBannerType(banner);
+                if (!renderSubscribed) { Game.RawFrameRender += DrawBanners; renderSubscribed = true; }
+            }
+            else menu.SetBannerType(Color.FromArgb(255, 115, 0, 12));
+            menu.SubtitleBackgroundColor = Color.FromArgb(240, 30, 4, 8);
+            menu.DescriptionSeparatorColor = Color.FromArgb(255, 180, 20, 30);
+        }
+
+        private void DrawBanners(object sender, Rage.GraphicsEventArgs e)
+        {
+            if (pool != null && menu != null && menu.Visible) pool.DrawBanners(e.Graphics);
+        }
+
         internal void Close()
         {
             if (closed) return;
             closed = true;
+            if (renderSubscribed) { Game.RawFrameRender -= DrawBanners; renderSubscribed = false; }
             if (menu != null) menu.Visible = false;
         }
     }
