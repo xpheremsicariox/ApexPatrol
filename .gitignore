@@ -1,0 +1,10 @@
+bin/
+obj/
+*.dll
+*.pdb
+.vs/
+package/
+*.zip
+!libs/ApexCommon.dll
+
+*.zip.sha256

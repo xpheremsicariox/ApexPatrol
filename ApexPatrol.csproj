@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ApexPatrol</AssemblyName>
+    <RootNamespace>ApexPatrol</RootNamespace>
+    <!-- Point GTA5_DIR at your GTA V folder, e.g. set GTA5_DIR=C:\Games\GTAV
+         LSPDFR is referenced from that install only. It is never committed
+         to this repo and never copied into the release. -->
+    <Gta5Dir Condition="'$(GTA5_DIR)' != ''">$(GTA5_DIR)</Gta5Dir>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Compile-time only: ExcludeAssets=runtime keeps these DLLs out of
+         the build output, so the release ships ApexPatrol.dll (+ .ini) only.
+         Players supply their own RPH / RAGENativeUI / LSPDFR installs. -->
+    <PackageReference Include="RagePluginHook" Version="1.124.0" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="RAGENativeUI" Version="1.9.3" PrivateAssets="all" ExcludeAssets="runtime" />
+    <!-- Lets net48 build on machines without the Windows targeting pack. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="LSPD First Response">
+      <HintPath>$(Gta5Dir)\Plugins\LSPD First Response.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ApexCommon"><HintPath>$(Gta5Dir)\ApexCommon.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <Target Name="CheckLspdfrReference" BeforeTargets="CoreCompile">
+    <Error Condition="'$(Gta5Dir)' == ''"
+           Text="GTA5_DIR is not set. Point it at your GTA V folder so the build can reference Plugins\LSPD First Response.dll from your own LSPDFR install. Nothing is downloaded into or committed to this repo." />
+    <Error Condition="'$(Gta5Dir)' != '' and !Exists('$(Gta5Dir)\Plugins\LSPD First Response.dll')"
+           Text="LSPD First Response.dll not found under $(Gta5Dir)\Plugins. Check GTA5_DIR points at the GTA V folder with LSPDFR installed." />
+  </Target>
+</Project>

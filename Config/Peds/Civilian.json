@@ -1,0 +1,5547 @@
+[
+  {
+    "model": "a_c_boar",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_boar_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_cat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_cat_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_chickenhawk",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_chimp",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_chimp_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_chop",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_chop_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_cormorant",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_cow",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_coyote",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_coyote_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_crow",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_deer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_deer_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_dolphin",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_fish",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_hen",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_humpback",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_husky",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_killerwhale",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_mtlion",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_mtlion_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_panther",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_pig",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_pigeon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_poodle",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_pug",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_pug_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_rabbit_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_rabbit_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_rat",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_retriever",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_rhesus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_rottweiler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_rottweiler_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_seagull",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_sharkhammer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_sharktiger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_shepherd",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_stingray",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_c_westy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_beach_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_bevhills_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_bevhills_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_bodybuild_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_business_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_downtown_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_eastsa_01",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_eastsa_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_fatbla_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_fatcult_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_fatwhite_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_genbiker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_genstreet_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_ktown_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_ktown_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_prolhost_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_salton_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_skidrow_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_soucent_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_soucent_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_soucentmc_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_tourist_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_tramp_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_m_trampbeac_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_o_genstreet_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_o_indian_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_o_ktown_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_o_salton_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_o_soucent_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_o_soucent_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_beach_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_beach_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_bevhills_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_bevhills_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_bevhills_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_bevhills_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_bevhills_05",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_business_01",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_business_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_business_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_business_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_carclub_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_carclub_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_clubcust_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_clubcust_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_clubcust_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_clubcust_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_eastsa_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_eastsa_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_eastsa_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_epsilon_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_femaleagent",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_fitness_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_fitness_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_gencaspat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_genhot_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_golfer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_hiker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_hippie_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_hipster_01",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_hipster_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_hipster_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_hipster_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_indian_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_juggalo_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_runner_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_rurmeth_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_scdressy_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_skater_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_smartcaspat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_soucent_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_soucent_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_soucent_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_studioparty_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_studioparty_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_tennis_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_topless_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_tourist_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_tourist_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_vinewood_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_vinewood_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_vinewood_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_vinewood_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_f_y_yoga_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_acult_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_afriamer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_bankrobber_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_beach_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_beach_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_bevhills_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_bevhills_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_business_01",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_eastsa_01",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_eastsa_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_farmer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_fatlatin_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_genbiker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_genfat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_genfat_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_golfer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_hasjew_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_hillbilly_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_hillbilly_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_indian_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_ktown_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_malibu_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_mexcntry_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_mexlabor_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_mlcrisis_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_og_boss_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_paparazzi_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_polynesian_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_prolhost_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_rurmeth_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_salton_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_salton_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_salton_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_salton_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_skater_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_skidrow_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_socenlat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_soucent_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_soucent_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_soucent_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_soucent_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_stlat_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_studioparty_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_tennis_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_tourist_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_tramp_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_trampbeac_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_tranvest_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_m_tranvest_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_acult_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_acult_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_beach_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_beach_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_genstreet_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_ktown_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_salton_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_soucent_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_soucent_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_soucent_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_o_tramp_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_acult_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_acult_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_beach_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_beach_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_beach_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_beach_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_beachvesp_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_beachvesp_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_bevhills_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_bevhills_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_breakdance_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_busicas_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_business_01",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_business_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_business_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_carclub_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_carclub_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_clubcust_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_clubcust_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_clubcust_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_clubcust_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_cyclist_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_dhill_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_downtown_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_eastsa_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_eastsa_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_epsilon_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_epsilon_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_gay_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_gay_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_gencaspat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_genstreet_01",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_genstreet_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_golfer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_hasjew_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_hiker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_hippy_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_hipster_01",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_hipster_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_hipster_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_indian_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_jetski_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_juggalo_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_ktown_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_ktown_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_latino_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_methhead_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_mexthug_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_motox_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_motox_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_musclbeac_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_musclbeac_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_polynesian_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_roadcyc_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_runner_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_runner_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_salton_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_skater_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_skater_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_smartcaspat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_soucent_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_soucent_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_soucent_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_soucent_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_stbla_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_stbla_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_stlat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_studioparty_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_stwhi_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_stwhi_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_sunbathe_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_surfer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_tattoocust_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_vindouche_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_vinewood_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_vinewood_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_vinewood_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_vinewood_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "a_m_y_yoga_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_amandatownley",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_amandatownley_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_andreas",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_ashley",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_bankman",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_barry",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_beverly",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_brad",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_bradcadaver",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_carbuyer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_casey",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_chengsr",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_chrisformage",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_clay",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_dale",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_davenorton",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_debra",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_denise",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_devin",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_dom",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_dreyfuss",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_drfriedlander",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_drfriedlander_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_fabien",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_fbisuit_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_floyd",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_guadalope",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_gurk",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_hunter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_janet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_jewelass",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_jimmyboston",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_jimmydisanto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_jimmydisanto2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_joeminuteman",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_johnnyklebitz",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_josef",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_josh",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_karen_daniels",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_lamardavis",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_lamardavis_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_lazlow",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_lazlow_2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_lestercrest",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_lestercrest_2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_lestercrest_3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_lifeinvad_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_magenta",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_manuel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_marnie",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_martinmadrazo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_martinmadrazo_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_maryann",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_michelle",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_milton",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_molly",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_movpremf_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_movpremmale",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_mrk",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_mrs_thornhill",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_mrsphillips",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_natalia",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_nervousron",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_nervousron_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_nigel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_old_man1a",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_old_man2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_omega",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_orleans",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_paper",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_patricia",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_patricia_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_priest",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_prolsec_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_russiandrunk",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_siemonyetarian",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_solomon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_stevehains",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_stretch",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_tanisha",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_taocheng",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_taocheng2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_taostranslator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_taostranslator2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_tenniscoach",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_terry",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_tom",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_tomepsilon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_tracydisanto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_wade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cs_zimbor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_abigail",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_agatha",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_agent",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_agent14_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_alan",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_anita",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_anton",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ary",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ary_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_avery",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_avi_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_avischwartzman_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_avischwartzman_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_avon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ballas_leader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ballasog",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_billionaire",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_bogdan",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_bride",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_brucie2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_bryony",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_burgerdrug",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_callgirl_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_callgirl_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_car3guy1",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_car3guy2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_celeb_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_charlie_reed",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_chef",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_chef2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_chef_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_chin_goon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_cletus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_cop",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_customer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_dax",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_denise_friend",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_dix",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_djblamadon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_drugdealer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_englishdave",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_englishdave_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_faber_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_fos_rep",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_g",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_georginacheng",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_golfer_a",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_golfer_b",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_groom",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_grove_str_dlr",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_gustavo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_hao",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_hao_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_helmsmanpavel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_helmsmanpavel_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_huang",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_hugh",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_imani",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_imran",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_isldj_00",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_isldj_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_isldj_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_isldj_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_isldj_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_jackhowitzer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_jamalamir",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_janitor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_jenettee",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_jio",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_jio_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_jodimarshall",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_johnny_guns",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_juanstrickler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_labrat",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_luchadora",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_maude",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_maude_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_miguelmadrazo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_mimi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_mjo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_mjo_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_money",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_moodyman_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_mp_agent14",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_mrs_r",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_musician_00",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_mweather",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ortega",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_oscar",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_oscar_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_paige",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_party_promo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_popov",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_porndudes",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_prologuedriver",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_prolsec",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_rafdeangelis",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ramp_gang",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ramp_hic",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ramp_hipster",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ramp_marine",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_ramp_mex",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_rashcosvki",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_reporter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_req_officer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_roccopelosi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_screen_writer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_security_a",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_sessanta",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_sol",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_soundeng_00",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_sss",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_stripper_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_stripper_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_talcc",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_talmm",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_thornton",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_tomcasino",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_tonya",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_tonyprince",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_trafficwarden",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_undercover",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_vagos_leader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_vagspeak",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_valentina",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_vernon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_vincent",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_vincent_2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_vincent_4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_weiss",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_wendy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "csb_yusufamir",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_f_importexport_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_f_m_fooliganz_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_f_m_undeadmage",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_f_y_ballas_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_f_y_families_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_f_y_lost_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_f_y_vagos_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_importexport_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_armboss_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_armgoon_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_armlieut_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_cartelgoons_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_cartelguards_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_cartelguards_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_casrn_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_chemwork_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_chiboss_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_chicold_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_chigoon_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_chigoon_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_fooliganz_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_friedlandergoons_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_genthug_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_goons_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_knoway_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_korboss_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_maragrande_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_mexboss_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_mexboss_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_prisoners_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_slasher_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_zombie_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_zombie_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_zombie_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_zombie_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_m_zombie_05",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_armgoon_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_azteca_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_ballaeast_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_ballaorig_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_ballasout_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_famca_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_famdnf_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_famfor_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_korean_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_korean_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_korlieut_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_lost_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_lost_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_lost_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_mexgang_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_mexgoon_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_mexgoon_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_mexgoon_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_pologoon_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_pologoon_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_salvaboss_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_salvagoon_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_salvagoon_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_salvagoon_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_strpunk_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "g_m_y_strpunk_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hc_driver",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hc_gunman",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hc_hacker",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_abigail",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_acidlabcook",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_agatha",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_agent",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_agent14_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_agent_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ahronward",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_amandatownley",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_amandatownley_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_andreas",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_armsmanufac_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ary",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ary_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ashley",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_avery",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_avi_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_avischwartzman_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_avischwartzman_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_avon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ballas_leader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ballasog",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bankman",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_barry",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_benny",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_benny_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bestmen",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_beverly",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_billionaire",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bountytarget_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bountytarget_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bountytarget_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bountytarget_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bountytarget_05",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bountytarget_06",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_brad",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_bride",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_brucie2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_callgirl_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_callgirl_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_car3guy1",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_car3guy2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_casey",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_celeb_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_charlie_reed",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_chef",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_chef2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_chef_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_chengsr",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_chrisformage",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_clay",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_claypain",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_cletus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_dale",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_davenorton",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_dax",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_denise",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_devin",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_dix",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djblamadon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djblamrupert",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djblamryanh",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djblamryans",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djdixmanager",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djgeneric_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djsolfotios",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djsoljakob",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djsolmanager",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djsolmike",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djsolrobt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djtalaurelia",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_djtalignazio",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_dom",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_dreyfuss",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_drfriedlander",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_drfriedlander_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_drugdealer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_englishdave",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_englishdave_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_entourage_a",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_entourage_b",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_faber_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_fabien",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_fbisuit_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_fibleader_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_floyd",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_fooliganz_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_fooliganz_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_furry",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_g",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_georginacheng",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_golfer_a",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_golfer_b",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_groom",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_guadalope",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_gunvanseller",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_gustavo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_gustavo_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_hao",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_hao_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_helmsmanpavel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_helmsmanpavel_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_hippyleader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_huang",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_hunter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_imani",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_isldj_00",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_isldj_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_isldj_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_isldj_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_isldj_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_isldj_04_d_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_isldj_04_d_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_isldj_04_e_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jackie",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jamalamir",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_janet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jay_norris",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jaywalker",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jenettee",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jewelass",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jimmyboston",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jimmyboston_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jimmydisanto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jimmydisanto2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jio",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jio_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_jodimarshall",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_joeminuteman",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_johnny_guns",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_johnnyklebitz",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_josef",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_josh",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_juanstrickler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_karen_daniels",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_kaylee",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_kerrymcintosh",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_kerrymcintosh_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_labrat",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lacey_jones_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lamardavis",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lamardavis_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lazlow",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lazlow_2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lestercrest",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lestercrest_2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lestercrest_3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lifeinvad_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lifeinvad_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_lildee",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_luchadora",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_madrazodriver_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_magenta",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_malc",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_manuel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_marnie",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_martinmadrazo_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_maryann",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mason_duggan",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_maude",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_maudebf",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mechanic_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mechanic_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mechanic_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_michelle",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_miguelmadrazo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_milton",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mimi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mjo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mjo_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_molly",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_money",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_moodyman_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mp_agent14",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mrk",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mrs_thornhill",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_mrsphillips",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_musician_00",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_natalia",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_nervousron",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_nervousron_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_nigel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_old_man1a",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_old_man2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_oldrichguy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_omega",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_oneil",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_orleans",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ortega",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_oscar_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_paige",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_paper",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_party_promo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_patricia",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_patricia_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_pernell_moss",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_pilot",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_pilot_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_popov",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_priest",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_prolsec_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_rafdeangelis",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ramp_gang",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ramp_hic",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ramp_hipster",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_ramp_mex",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_rashcosvki",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_req_officer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_roccopelosi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_roostermccraw",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_russiandrunk",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_sacha",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_screen_writer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_security_a",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_sessanta",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_siemonyetarian",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_skeleton_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_sol",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_solomon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_soundeng_00",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_sss",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_stevehains",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_stretch",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_subcrewhead",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_talcc",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_talina",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_talmm",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tanisha",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_taocheng",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_taocheng2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_taostranslator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_taostranslator2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tenniscoach",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_terry",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_thornton",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tomcasino",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tomepsilon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tonya",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tonyprince",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tracydisanto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_trafficwarden",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tylerdix",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_tylerdix_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_vagos_leader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_vagspeak",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_valencheat",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_valentina",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_vernon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_vincent",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_vincent_2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_vincent_3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_vincent_4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_wade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_warehouseboss",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_weiss",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_wendy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_yusufamir",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_zimbor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ig_zombie_dj_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_bennymech_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_boatstaff_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_cardesign_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_chbar_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_cocaine_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_counterfeit_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_deadhooker",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_execpa_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_execpa_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_forgery_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_freemode_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_helistaff_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_meth_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_misty_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_stripperlite",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_f_weed_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_g_m_pros_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_headtargets",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_avongoon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_boatstaff_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_bogdangoon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_claude_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_cocaine_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_counterfeit_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_exarmy_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_execpa_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_famdd_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_fibsec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_forgery_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_freemode_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_g_vagfun_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_marston_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_meth_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_niko_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_securoguard_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_shopkeep_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_waremech_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_weapexp_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_weapwork_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_m_weed_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mp_s_m_armoured_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "p_franklin_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "p_michael_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "player_one",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "player_two",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "player_zero",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_m_autoshop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_m_fembarber",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_m_maid_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_m_retailstaff_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_m_shop_high",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_m_studioassist_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_m_sweatshop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_m_warehouse_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_airhostess_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_bartender_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_baywatch_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_beachbarstaff_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_casino_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_clubbar_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_clubbar_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_cop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_factory_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_hooker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_hooker_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_hooker_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_migrant_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_movprem_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_ranger_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_scrubs_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_sheriff_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_shop_low",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_shop_mid",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_stripper_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_stripper_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_stripperlite",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_sweatshop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_ammucountry",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_armoured_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_armoured_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_autoshop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_autoshop_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_autoshop_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_bailoffice_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_bouncer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_bouncer_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_ccrew_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_ccrew_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_ccrew_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_chemsec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_ciasec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_cntrybar_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_cop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_dockwork_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_doctor_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_drugprocess_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_fiboffice_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_fiboffice_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_fibsec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_fieldworker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_gaffer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_gardener_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_gentransport",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_hairdress_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_hazmatworker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_highsec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_highsec_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_highsec_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_highsec_04",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_highsec_05",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_highsec_06",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_janitor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_lathandy_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_lifeinvad_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_linecook",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_lsmetro_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_mariachi_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_marine_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_marine_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_migrant_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_movalien_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_movprem_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_movspace_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_paramedic_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_pilot_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_pilot_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_postal_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_postal_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_prisguard_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_raceorg_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_scientist_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_security_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_snowcop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_strperf_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_strpreach_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_strvend_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_studioassist_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_studioprod_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_studiosoueng_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_subcrew_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_tattoo_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_trucker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_ups_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_ups_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_m_warehouse_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_o_busker_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_airworker",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_ammucity_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_armymech_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_autopsy_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_barman_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_baywatch_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_blackops_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_blackops_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_blackops_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_busboy_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_casino_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_chef_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_clown_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_clubbar_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_construct_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_construct_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_cop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_dealer_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_devinsec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_dockwork_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_doorman_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_dwservice_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_dwservice_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_factory_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_fireman_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_garbage",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_grip_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_hwaycop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_marine_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_marine_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_marine_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_mime",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_pestcont_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_pilot_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_prismuscl_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_prisoner_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_ranger_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_robber_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_sheriff_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_shop_mask",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_strvend_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_swat_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_uscg_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_valet_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_waiter_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_waretech_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_westsec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_westsec_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_winclean_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_xmech_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_xmech_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_m_y_xmech_02_mp",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slod_human",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slod_large_quadped",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slod_small_quadped",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_m_casinocash_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_m_casinoshop_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_m_corpse_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_m_debbie_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_m_drowned_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_m_miranda",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_m_miranda_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_m_promourn_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_o_carol",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_o_eileen",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_o_moviestar",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_o_prolhost_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_beth",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_bikerchic",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_comjane",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_corpse_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_corpse_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_danceburl_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_dancelthr_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_dancerave_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_hotposh_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_jewelass_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_lauren",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_mistress",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_poppymich",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_poppymich_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_princess",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_spyactress",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_f_y_taylor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_aldinapoli",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_bankman",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_bikehire_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_blane",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_curtis",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_doa_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_edtoh",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_fibarchitect",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_filmdirector",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_glenstank_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_griff_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_jesus_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_jewelsec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_jewelthief",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_juggernaut_03",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_markfost",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_partytarget",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_prolsec_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_promourn_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_rivalpap",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_spyactor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_streetart_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_vince",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_willyfist",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_yeti",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_m_yulemonster",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_o_dean",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_o_filmnoir",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_o_finguru_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_o_taphillbilly",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_o_tramp_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_abner",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_antonb",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_babyd",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_baygor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_burgerdrug_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_caleb",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_chip",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_corpse_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_croupthief_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_cyclist_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_danceburl_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_dancelthr_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_dancerave_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_fibmugger_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_gabriel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_guido_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_gunvend_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_hippie_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_imporage",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_juggernaut_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_juggernaut_02",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_justin",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_mani",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_militarybum",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_paparazzi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_party_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_pogo_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_prisoner_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_proldriver_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_rsranger_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_sbike",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_smugmech_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_staggrm_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_tattoo_01",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_ushi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "u_m_y_zombie_01",
+    "enabled": false,
+    "spawnWeight": 10
+  }
+]

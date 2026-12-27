@@ -1,0 +1,8 @@
+# Phase 8 — Officer assistance
+Warrant/impairment traffic contacts and a configurable fraction of disturbance contacts can request one shared session-level backup ticket. Nearest eligible district officer is assigned first, using the existing fleet Busy claim. A local arrival is confirmed by distance and vehicle speed; the backup remains seated and claimed until encounter cleanup. Requests are cooldown-limited and time-bounded. Nearby players may receive a notification and may approach under the existing handoff policy; no mandatory callout or new keybind.
+
+External backup is opt-in and used only when a local officer is unavailable and the player is near the incident (Ultimate Backup is player-centered). ApexCommon BackupDispatchBridge owns provider detection and request dispatch. A submitted/accepted/unconfirmed request is not an arrival confirmation. The encounter waits only until its deadline; no second provider or retry is issued. External responders are never adopted or deleted by ApexPatrol. No new SDK references.
+
+This phase provides police assistance only. Emergency medical dispatch, native pursuit/arrest, coordinated on-foot backup and explicit player accept/decline workflows remain deferred. Simulated warrant and impairment flags do not create actual charges.
+
+Validation pending: Windows compilation against ApexCommon 1.6.0+, actual GTA V task routing, local arrival, claim release on all terminal paths, cooldown and simultaneous scene contention, provider availability and response statuses, low FPS and duty cancellation. External backup is disabled by default until verified in-game.

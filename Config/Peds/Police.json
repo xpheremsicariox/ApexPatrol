@@ -1,0 +1,26 @@
+[
+  {
+    "model": "s_m_y_cop_01",
+    "agency": "LSPD",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_cop_01",
+    "agency": "LSPD",
+    "enabled": true,
+    "spawnWeight": 5
+  },
+  {
+    "model": "s_m_y_sheriff_01",
+    "agency": "LSSD",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s_f_y_sheriff_01",
+    "agency": "LSSD",
+    "enabled": true,
+    "spawnWeight": 5
+  }
+]

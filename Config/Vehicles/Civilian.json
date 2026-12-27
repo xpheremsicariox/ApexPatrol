@@ -1,0 +1,4607 @@
+[
+  {
+    "model": "adder",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "airbus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "airtug",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "akula",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "akuma",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "aleutian",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "alkonost",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "alpha",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "alphaz1",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ambulance",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "annihilator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "annihilator2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "apc",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "arbitergt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ardent",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "armytanker",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "armytrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "armytrailer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "asbo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "asea",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "asea2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "asterope",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "asterope2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "astrale",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "astron",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "astron2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "autarch",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "avarus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "avenger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "avenger2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "avenger3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "avenger4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "avisa",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bagger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baletrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baller",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baller2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baller3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baller4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baller5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baller6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baller7",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "baller8",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "banshee",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "banshee2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "banshee3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "barracks",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "barracks2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "barracks3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "barrage",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bati",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bati2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "benson",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "benson2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "besra",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bestiagts",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bf400",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bfinjection",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "biff",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bifta",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bison",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bison2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bison3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bjxl",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blazer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blazer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blazer3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blazer4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blazer5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blimp",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blimp2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blimp3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blista",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blista2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "blista3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bmx",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boattrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boattrailer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boattrailer3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bobcatxl",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bodhi2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bombushka",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boxville",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boxville2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boxville3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boxville4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boxville5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "boxville6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brawler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brickade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brickade2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brigham",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brioso",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brioso2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brioso3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "broadway",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bruiser",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bruiser2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bruiser3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brutus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brutus2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "brutus3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "btype",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "btype2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "btype3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buccaneer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buccaneer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buffalo",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buffalo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buffalo3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buffalo4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buffalo5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bulldozer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bullet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "burrito",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "burrito2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "burrito3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "burrito4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "burrito5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "bus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buzzard",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "buzzard2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cablecar",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "caddy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "caddy2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "caddy3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "calico",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "camper",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "caracara",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "caracara2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "carbonizzare",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "carbonrs",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cargobob",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cargobob2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cargobob3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cargobob4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cargobob5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cargoplane",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cargoplane2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "casco",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "castigator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cavalcade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cavalcade2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cavalcade3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cerberus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cerberus2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cerberus3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "champion",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "chavosv6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cheburek",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cheetah",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cheetah2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cheetah3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "chernobog",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "chimera",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "chino",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "chino2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cinquemila",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cliffhanger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "clique",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "clique2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "club",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "coach",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cog55",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cog552",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cogcabrio",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cognoscenti",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cognoscenti2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "comet2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "comet3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "comet4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "comet5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "comet6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "comet7",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "conada",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "conada2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "contender",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "coquette",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "coquette2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "coquette3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "coquette4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "coquette5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "coquette6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "corsita",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "coureur",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cruiser",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "crusader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cuban800",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cutter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cyclone",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cyclone2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "cypher",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "daemon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "daemon2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "deathbike",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "deathbike2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "deathbike3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "defiler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "deity",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "deluxo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "deveste",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "deviant",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "diablous",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "diablous2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dilettante",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dilettante2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dinghy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dinghy2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dinghy3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dinghy4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dinghy5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dloader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "docktrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "docktug",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dodo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator10",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator7",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator8",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dominator9",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dorado",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "double",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "drafter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "draugur",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftchavosv6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftcheburek",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftcypher",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftdominator10",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftdominator9",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "drifteuros",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftfr36",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftfuto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftfuto2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftgauntlet4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "drifthardy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftjester",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftjester3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftkeitora",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftl352",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftnebula",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftremus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftrt3000",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftsentinel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftsentinel2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "drifttampa",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftvorschlag",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftyosemite",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "driftzr350",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dubsta",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dubsta2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dubsta3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dukes",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dukes2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dukes3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dump",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dune",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dune2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dune3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dune4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dune5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "duster",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "duster2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "dynasty",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "elegy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "elegy2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ellie",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "emerus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "emperor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "emperor2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "emperor3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "enduro",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "entity2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "entity3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "entityxf",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "envisage",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "esskey",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "eudora",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "euros",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "eurosx32",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "everon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "everon2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "everon3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "exemplar",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "f620",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "faction",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "faction2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "faction3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fagaloa",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "faggio",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "faggio2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "faggio3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fbi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fbi2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fcr",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fcr2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "felon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "felon2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "feltzer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "feltzer3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "firebolt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "firetruk",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fixter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "flashgt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "flatbed",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "flatbed2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fmj",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fmj2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "forklift",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "formula",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "formula2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fq2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fr36",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freecrawler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freight",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freight2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freightcar",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freightcar2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freightcar3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freightcont1",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freightcont2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freightgrain",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "freighttrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "frogger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "frogger2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fugitive",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "furia",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "furoregt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "fusilade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "futo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "futo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gargoyle",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gauntlet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gauntlet2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gauntlet3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gauntlet4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gauntlet5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gauntlet6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gb200",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gburrito",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gburrito2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "glendale",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "glendale2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gp1",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "graintrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "granger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "granger2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "greenwood",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gresley",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "growler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gt500",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "gt750",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "guardian",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "habanero",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hakuchou",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hakuchou2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "halftrack",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "handler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hardy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hauler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hauler2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "havok",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hellion",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hermes",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hexer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hotknife",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hotring",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "howard",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hunter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "huntley",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hustler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "hydra",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ignus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ignus2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "imorgon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "impaler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "impaler2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "impaler3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "impaler4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "impaler5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "impaler6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "imperator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "imperator2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "imperator3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "inductor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "inductor2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "infernus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "infernus2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ingot",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "innovation",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "insurgent",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "insurgent2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "insurgent3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "intruder",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "issi2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "issi3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "issi4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "issi5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "issi6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "issi7",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "issi8",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "itali2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "italigtb",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "italigtb2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "italigto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "italirsx",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "iwagen",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jackal",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jb700",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jb7002",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jester",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jester2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jester3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jester4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jester5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jetmax",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "journey",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "journey2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jubilee",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "jugular",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "kalahari",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "kamacho",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "kanjo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "kanjosj",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "keitora",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "khamelion",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "khanjali",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "komoda",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "kosatka",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "krieger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "kuruma",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "kuruma2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "l35",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "l352",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "landstalker",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "landstalker2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "lazer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "le7b",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "lectro",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "lguard",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "limo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "lm87",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "locust",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "longfin",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "luiva",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "lurcher",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "luxor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "luxor2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "lynx",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mamba",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mammatus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "manana",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "manana2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "manchez",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "manchez2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "manchez3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "marquis",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "marshall",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "massacro",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "massacro2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "maverick",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "maverick2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "menacer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mesa",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mesa2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mesa3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "metrotrain",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "michelli",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "microlight",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "miljet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "minimus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "minitank",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "minivan",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "minivan2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mixer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mixer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mogul",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "molotok",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "monroe",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "monster",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "monster3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "monster4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "monster5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "monstrociti",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "moonbeam",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "moonbeam2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mower",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mule",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mule2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mule3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mule4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "mule5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nebula",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nemesis",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "neo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "neon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nero",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nero2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nightblade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nightshade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nightshark",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nimbus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ninef",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ninef2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "niobe",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "nokota",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "novak",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "omnis",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "omnisegt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "openwheel1",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "openwheel2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "oppressor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "oppressor2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "oracle",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "oracle2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "osiris",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "outlaw",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "packer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "panthere",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "panto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "paradise",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "paragon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "paragon2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "paragon3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pariah",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "patriot",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "patriot2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "patriot3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "patrolboat",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pbus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pbus2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pcj",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "penetrator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "penumbra",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "penumbra2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "peyote",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "peyote2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "peyote3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pfister811",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "phantom",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "phantom2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "phantom3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "phantom4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "phoenix",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "picador",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pigalle",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pipistrello",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pizzaboy",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polbuffalo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polbuffalo6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polcaracara",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polcoquette4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "poldominator10",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "poldorado",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polfaction2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polgauntlet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polgreenwood",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "police",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "police2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "police3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "police4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "police5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "policeb",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "policeb2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "policeold1",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "policeold2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "policet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "policet3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polimpaler5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polimpaler6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polmav",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "polterminus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pony",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pony2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "postlude",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pounder",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pounder2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "powersurge",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "prairie",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pranger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "predator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "premier",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "previon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "primo",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "primo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "proptrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "prototipo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "pyro",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "r300",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "radi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "raiden",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "raiju",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "raketrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rallytruck",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rancherxl",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rancherxl2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rapidgt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rapidgt2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rapidgt3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rapidgt4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "raptor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ratbike",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ratel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ratloader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ratloader2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rcbandito",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "reaper",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rebel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rebel2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rebla",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "reever",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "regina",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "remus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rentalbus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "retinue",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "retinue2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "revolter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rhapsody",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rhinehart",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rhino",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "riata",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "riot",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "riot2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ripley",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rocoto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rogue",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "romero",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rrocket",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rt3000",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rubble",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ruffian",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ruiner",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ruiner2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ruiner3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ruiner4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rumpo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rumpo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "rumpo3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ruston",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s80",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "s95",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sabregt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sabregt2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sadler",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sadler2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sanchez",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sanchez2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sanctus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sandking",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sandking2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "savage",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "savestra",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sc1",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "scarab",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "scarab2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "scarab3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "schafter2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "schafter3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "schafter4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "schafter5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "schafter6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "schlagen",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "schwarzer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "scorcher",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "scramjet",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "scrap",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seabreeze",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seashark",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seashark2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seashark3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seasparrow",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seasparrow2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seasparrow3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seminole",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seminole2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sentinel",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sentinel2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sentinel3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sentinel4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sentinel5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sentinel6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "serrano",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "seven70",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "shamal",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sheava",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sheriff",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sheriff2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "shinobi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "shotaro",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "skylift",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slamtruck",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slamvan",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slamvan2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slamvan3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slamvan4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slamvan5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "slamvan6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sm722",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sovereign",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "specter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "specter2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "speeder",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "speeder2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "speedo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "speedo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "speedo4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "speedo5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "squaddie",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "squalo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stafford",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stalion",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stalion2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stanier",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "starling",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stinger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stingergt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stingertt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stockade",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stockade3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stockade4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stratum",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "streamer216",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "streiter",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stretch",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "strikeforce",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stromberg",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stryder",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "stunt",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "submersible",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "submersible2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sugoi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sultan",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sultan2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sultan3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sultanrs",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "suntrap",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "superd",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "supervolito",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "supervolito2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "surano",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "surfer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "surfer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "surfer3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "surge",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "suzume",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "swift",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "swift2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "swinger",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "t20",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "taco",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tahoma",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tailgater",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tailgater2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "taipan",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tampa",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tampa2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tampa3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tampa4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tanker",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tanker2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tankercar",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "taxi",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "technical",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "technical2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "technical3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tempesta",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tenf",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tenf2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "terbyte",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "terminus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tezeract",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "thrax",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "thrust",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "thruster",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tigon",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tiptruck",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tiptruck2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "titan",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "titan2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "toreador",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "torero",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "torero2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tornado",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tornado2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tornado3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tornado4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tornado5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tornado6",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "toro",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "toro2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "toros",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tourbus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "towtruck",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "towtruck2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "towtruck3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "towtruck4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tr2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tr3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tr4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tractor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tractor2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tractor3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailerlarge",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailerlogs",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailers",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailers2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailers3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailers4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailers5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailersmall",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trailersmall2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trash",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trash2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trflat",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tribike",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tribike2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tribike3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trophytruck",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "trophytruck2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tropic",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tropic2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tropos",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tug",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tula",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tulip",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tulip2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "turismo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "turismo3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "turismor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tvtrailer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tvtrailer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tyrant",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "tyrus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "uranus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "utillitruck",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "utillitruck2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "utillitruck3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vacca",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vader",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vagner",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vagrant",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "valkyrie",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "valkyrie2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vamos",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vectre",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "velum",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "velum2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "verlierer2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "verus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vestra",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vetir",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "veto",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "veto2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vigero",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vigero2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vigero3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vigilante",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vindicator",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "virgo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "virgo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "virgo3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "virtue",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "viseris",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "visione",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vivanite",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vivanite2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "volatol",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "volatus",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "voltic",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "voltic2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "voodoo",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "voodoo2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vorschlaghammer",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vortex",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "vstr",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "warrener",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "warrener2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "washington",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "wastelander",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "weevil",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "weevil2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "windsor",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "windsor2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "winky",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "wolfsbane",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "woodlander",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "xa21",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "xls",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "xls2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "xtreme",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "yosemite",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "yosemite1500",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "yosemite2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "yosemite3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "youga",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "youga2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "youga3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "youga4",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "youga5",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "z190",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zeno",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zentorno",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zhaba",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zion",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zion2",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zion3",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zombiea",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zombieb",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zorrusso",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zr350",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zr380",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zr3802",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "zr3803",
+    "enabled": false,
+    "spawnWeight": 10
+  },
+  {
+    "model": "ztype",
+    "enabled": false,
+    "spawnWeight": 10
+  }
+]

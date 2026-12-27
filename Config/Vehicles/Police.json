@@ -1,0 +1,38 @@
+[
+  {
+    "model": "police",
+    "agency": "LSPD",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "police2",
+    "agency": "LSPD",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "police3",
+    "agency": "LSPD",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "police4",
+    "agency": "LSPD",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sheriff",
+    "agency": "LSSD",
+    "enabled": true,
+    "spawnWeight": 10
+  },
+  {
+    "model": "sheriff2",
+    "agency": "LSSD",
+    "enabled": true,
+    "spawnWeight": 10
+  }
+]
