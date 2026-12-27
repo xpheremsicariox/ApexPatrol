@@ -34,9 +34,9 @@ namespace ApexPatrol.Integrations
 
             try
             {
-                if (ElsCompatibilityBridge.IsAvailable && ElsCompatibilityBridge.IsElsVehicle(vehicle))
+                if (ElsCompatibilityBridge.IsElsAsiInstalled && ElsCompatibilityBridge.IsElsControlledVehicle(vehicle))
                 {
-                    return ElsCompatibilityBridge.TryCutSirens(vehicle, keepLightingActive);
+                    return ElsCompatibilityBridge.TrySilencePlayerVehicleOnExit(vehicle, vehicle.IsSirenOn && !vehicle.IsSirenSilent, vehicle.IsSirenOn);
                 }
             }
             catch
