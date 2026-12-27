@@ -35,7 +35,7 @@ namespace ApexPatrol.Patrol
                         if (blip != null && blip.Exists())
                         {
                             blip.IsFriendly = true;
-                            blip.IsShortRange = true;
+                            NativeFunction.Natives.SET_BLIP_AS_SHORT_RANGE(blip, true);
                             blip.Scale = Math.Max(0.35f, Math.Min(1.2f, scale));
                             blip.Color = Color.CornflowerBlue;
                             blip.Alpha = Math.Max(30, Math.Min(255, alpha)) / 255.0f;
