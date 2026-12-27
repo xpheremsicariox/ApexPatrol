@@ -2,7 +2,7 @@ name: ApexPatrol Windows build
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: windows-latest
@@ -30,3 +30,17 @@ jobs:
             ApexPatrol-0.1.0-dev.zip
             ApexPatrol-0.1.0-dev.zip.sha256
           if-no-files-found: error
+      - name: Publish ApexPatrol v0.1.0 release
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view v0.1.0 --repo $env:GITHUB_REPOSITORY 2>$null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create v0.1.0 --repo $env:GITHUB_REPOSITORY --target $env:GITHUB_SHA --title "ApexPatrol v0.1.0" --notes-file RELEASE_NOTES.md ApexPatrol-0.1.0-dev.zip ApexPatrol-0.1.0-dev.zip.sha256 INSTALLME.md LICENSE
+          } else {
+            gh release upload v0.1.0 --repo $env:GITHUB_REPOSITORY --clobber ApexPatrol-0.1.0-dev.zip ApexPatrol-0.1.0-dev.zip.sha256 INSTALLME.md LICENSE
+            gh release edit v0.1.0 --repo $env:GITHUB_REPOSITORY --title "ApexPatrol v0.1.0" --notes-file RELEASE_NOTES.md
+          }
+          if ($LASTEXITCODE -ne 0) { throw "Release publish failed" }
